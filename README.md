@@ -2,11 +2,12 @@
 
 
 
-.''.                ,-~~\    ,-==.       ;. 
+```
+.''.                ,-~~\    ,-==.       ;.
 '.' )  ___   .-.     (   \    (  (\     ; | 
    /  |   | _|_ \     |\. \    |\.\\    `.| 
  .'   | |_| (_)      _]_]`\\  _]_]`\\     | 
-
+```
 
  I'm curious about Software programming, PC hardware, building, troubleshooting, linux, and windows, local LLM's, Ollama, AI development.
 <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/e05d045f-f5f4-4f2a-b115-44e45c69282f" />
@@ -21,7 +22,6 @@
 
 
 
-<img width="20" height="20" alt="image(5)" src="https://github.com/user-attachments/assets/8cb6ff93-000f-4d40-b0de-c25290af067e" />
 <img width="20" height="20" alt="image(6)" src="https://github.com/user-attachments/assets/fbcf2a88-55df-4be1-ba2a-2d2e490ea7ed" />
 
 
